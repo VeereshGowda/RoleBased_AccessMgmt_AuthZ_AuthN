@@ -5,8 +5,8 @@
  */
 import { Configuration, LogLevel } from "@azure/msal-browser";
 
-const AZURE_CLIENT_ID = "172a5684-5c19-404f-a01a-a1d3bb538964";
-const AZURE_TENANT_ID = import.meta.env.VITE_AZURE_TENANT_ID || "YOUR_TENANT_ID";
+const AZURE_CLIENT_ID = import.meta.env.VITE_AZURE_CLIENT_ID || "";
+const AZURE_TENANT_ID = import.meta.env.VITE_AZURE_TENANT_ID || "";
 
 export const msalConfig: Configuration = {
   auth: {

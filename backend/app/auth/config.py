@@ -30,7 +30,7 @@ class AzureADConfig:
 
 def get_azure_ad_config() -> AzureADConfig:
     tenant_id = os.environ.get("AZURE_TENANT_ID", "")
-    client_id = os.environ.get("AZURE_CLIENT_ID", "172a5684-5c19-404f-a01a-a1d3bb538964")
+    client_id = os.environ.get("AZURE_CLIENT_ID", "")
 
     if not tenant_id:
         raise ValueError("AZURE_TENANT_ID environment variable is required")

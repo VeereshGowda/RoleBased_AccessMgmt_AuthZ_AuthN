@@ -43,8 +43,8 @@ curl -H "Authorization: Bearer eyJ0eXAiOi..." http://localhost:8000/api/me
 | Field              | Value                                                                                              |
 |--------------------|----------------------------------------------------------------------------------------------------|
 | Grant Type         | `Authorization Code (With PKCE)`                                                                   |
-| Auth URL           | `https://login.microsoftonline.com/0ae51e19-07c8-4e4b-bb6d-648ee58410f4/oauth2/v2.0/authorize`     |
-| Access Token URL   | `https://login.microsoftonline.com/0ae51e19-07c8-4e4b-bb6d-648ee58410f4/oauth2/v2.0/token`         |
+| Auth URL           | `https://login.microsoftonline.com/tenantID/oauth2/v2.0/authorize`     |
+| Access Token URL   | `https://login.microsoftonline.com/tenantID/oauth2/v2.0/token`         |
 | Client ID          | `172a5684-5c19-404f-a01a-a1d3bb538964`                                                             |
 | Scope              | `openid profile`                                                                                   |
 | Callback URL       | `http://localhost:3000`                                                                            |
